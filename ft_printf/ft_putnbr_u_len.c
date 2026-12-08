@@ -14,7 +14,7 @@
 
 int	ft_putnbr_u_len(unsigned int nbr)
 {
-	int		len;
+	int	len;
 
 	len = 0;
 	if (nbr >= 10)

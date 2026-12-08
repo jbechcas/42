@@ -18,16 +18,10 @@ int	ft_putnbr_h_len(unsigned long nbr, char format)
 	char			*hex;
 
 	len = 0;
-
 	if (format == 'x')
-	{
 		hex = "0123456789abcdef";
-	}
 	else
-	{
 		hex = "0123456789ABCDEF";
-	}
-
 	if (nbr >= 16)
 		len += ft_putnbr_h_len(nbr / 16, format);
 	len += ft_putchr_len((hex[nbr % 16]));
