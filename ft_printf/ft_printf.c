@@ -6,7 +6,7 @@
 /*   By: jbech-ca <jbech-ca@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 17:03:47 by jbech-ca          #+#    #+#             */
-/*   Updated: 2026/11/16 11:48:48 by jbech-ca         ###   ########.fr       */
+/*   Updated: 2026/12/09 10:35:39 by jbech-ca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,6 +41,8 @@ int	ft_printf(char const *str, ...)
 
 	i = 0;
 	count = 0;
+	if (str == NULL)
+		return (-1);
 	va_start(args, str);
 	while (str[i])
 	{
